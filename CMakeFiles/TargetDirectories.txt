@@ -1,0 +1,3 @@
+/Users/mason/Desktop/web_portfolio/cpuUtilization/CMakeFiles/cpuUtilization.dir
+/Users/mason/Desktop/web_portfolio/cpuUtilization/CMakeFiles/edit_cache.dir
+/Users/mason/Desktop/web_portfolio/cpuUtilization/CMakeFiles/rebuild_cache.dir
